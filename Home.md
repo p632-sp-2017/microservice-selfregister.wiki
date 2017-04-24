@@ -53,3 +53,6 @@ Make sure that you are using this inside Spring Boot application as this explici
 **Using Eclipse**
 1) Project → Build Path → Configure Build Path. Under Libraries tab, click Add Jars or Add External JARs and give the Jar path.
 
+A quick demo can be found [here](http://tech.bragboy.com/2016/01/quick-way-to-import-jar-in-eclipse.html)
+
+
