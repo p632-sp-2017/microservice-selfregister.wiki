@@ -1,0 +1,1 @@
+This project is meant for a Spring Boot application, since self register requires certain Meta Data for it to be able
