@@ -56,3 +56,7 @@ Make sure that you are using this inside Spring Boot application as this explici
 A quick demo can be found [here](http://tech.bragboy.com/2016/01/quick-way-to-import-jar-in-eclipse.html)
 
 
+## Essential Flag Setup in your project 
+
+
+
