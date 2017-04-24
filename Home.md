@@ -56,7 +56,9 @@ Make sure that you are using this inside Spring Boot application as this explici
 A quick demo can be found [here](http://tech.bragboy.com/2016/01/quick-way-to-import-jar-in-eclipse.html)
 
 
-## Essential Flag Setup in your project 
+### [Essential Meta Data](https://github.com/p632-sp-2017/microservice-selfregister/wiki/Essential-Meta-Data-to-be-set-in-your-Project)
+
+### [Functionality](https://github.com/p632-sp-2017/microservice-selfregister/wiki/Functionality)
 
 
 
