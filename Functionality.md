@@ -24,4 +24,4 @@ Below is the expected functionality of this project when every thing is setup pr
 
     2) If there are no other instances (URL list is empty), the entry is deleted altogether.
 
-![https://www.dropbox.com/s/8wgx9u4jms757kd/DeRegister.png?raw=1](De-Register)
+![De-Register](https://www.dropbox.com/s/8wgx9u4jms757kd/DeRegister.png?raw=1)
