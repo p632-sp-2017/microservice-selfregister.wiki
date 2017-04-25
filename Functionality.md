@@ -12,6 +12,8 @@ Below is the expected functionality of this project when every thing is setup pr
     
     2) If the URL is not present, then the current URL is added to the already existing list of URLs and the entry is updated in the catalog database.
 
+![Register](https://www.dropbox.com/s/t9ibymrxnpzemnu/Register.png?raw=1)
+
 #### When the application where the jar is added as a dependency is terminated:
 
 1. The jar makes the call to the microservice to get the latest list of URLs for the title. 
