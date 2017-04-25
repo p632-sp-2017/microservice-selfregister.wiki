@@ -1,4 +1,4 @@
-[https://www.dropbox.com/s/8wgx9u4jms757kd/DeRegister.png?raw=1](De-Register)Below is the expected functionality of this project when every thing is setup properly as discussed in the earlier pages.
+Below is the expected functionality of this project when every thing is setup properly as discussed in the earlier pages.
 
 #### When the application where the jar is added as a dependency is instantiated:
 
@@ -23,3 +23,5 @@
     1) If there are other instances (URL list is not empty), the entry is updated in the catalog with out the current URL.
 
     2) If there are no other instances (URL list is empty), the entry is deleted altogether.
+
+![https://www.dropbox.com/s/8wgx9u4jms757kd/DeRegister.png?raw=1](De-Register)
