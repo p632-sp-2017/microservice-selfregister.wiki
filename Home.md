@@ -45,21 +45,26 @@ Steps:-
 
 Make sure that you are using this inside Spring Boot application as this explicitly makes use of the Spring Boot annotation functionalities.
 
-**Using Intellij**
-1) Go to settings, ```(CMD + ;)``` Under the ```Project Settings```, Select ```Modules``` and Go to the ```Dependencies``` tab. 
+1) Copy the jar file in the resources folder of your Spring Boot application
 
-2) Click on ```+``` on the bottom and select the ```selfregistry auto configure jar``` file and accept.
+2) Add the following lines in `pom.xml` to add the jar file as a dependency to your project.
 
-**Using Eclipse**
-1) Project → Build Path → Configure Build Path. Under Libraries tab, click Add Jars or Add External JARs and give the Jar path.
+```
+    <dependency>
+        <groupId>edu.iu.uits</groupId>
+        <artifactId>selfregistry</artifactId>
+        <version>1.0-SNAPSHOT</version>
+        <scope>system</scope>
+        <systemPath>${project.basedir}/src/main/resources/selfregistry-1.0-SNAPSHOT.jar</systemPath>
+    </dependency>
+```
 
-A quick demo can be found [here](http://tech.bragboy.com/2016/01/quick-way-to-import-jar-in-eclipse.html)
+3) Run your application, the registration should work.
 
 ---
 
 ### [Essential Meta Data](https://github.com/p632-sp-2017/microservice-selfregister/wiki/Essential-Meta-Data-to-be-set-in-your-Project)
 
 ### [Functionality](https://github.com/p632-sp-2017/microservice-selfregister/wiki/Functionality)
-
 
 
